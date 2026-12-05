@@ -26,3 +26,4 @@ Demonstrates Pulse Width Modulation (PWM) on Arduino by reading a potentiometer 
 ```text
 Pot: 512  Brightness: 127
 ```
+

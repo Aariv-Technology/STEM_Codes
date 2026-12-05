@@ -18,3 +18,4 @@ Class 7 builds on Arduino fundamentals by introducing DC motor drivers (H-bridge
 | 6 | Gas Leak Alarm | MQ-2 analog thresholding, status LEDs | None | [6_GAS_LEAK_ALARM](6_GAS_LEAK_ALARM/README.md) |
 | 7 | Weather Station | DHT11 + Rain sensor + 16x2 I2C LCD | `DHT sensor library`, `LiquidCrystal I2C` | [7_WEATHER_STATION](7_WEATHER_STATION/README.md) |
 | 8 | Heart Rate & SpO2 Monitor | Non-blocking `millis()`, I2C bus sharing | `MAX30100lib`, `LiquidCrystal I2C` | [8_HEART_RATE_SPO2_MONITOR](8_HEART_RATE_SPO2_MONITOR/README.md) |
+

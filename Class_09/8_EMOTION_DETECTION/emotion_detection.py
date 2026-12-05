@@ -73,3 +73,4 @@ try:
 finally:
     cap.release()
     cv2.destroyAllWindows()
+

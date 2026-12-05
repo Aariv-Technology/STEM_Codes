@@ -32,3 +32,4 @@ Measures ambient **temperature**, **humidity** (DHT11), and **air quality** (MQ-
 ## Setup
 1. Update `BLYNK_TEMPLATE_ID`, `BLYNK_TEMPLATE_NAME`, `BLYNK_AUTH_TOKEN`, `ssid`, and `pass` at the top of `1_AIR_QUALITY_MONITOR.ino`.
 2. Select **ESP32 Dev Module**, upload, and open Serial Monitor at **`115200`** baud.
+

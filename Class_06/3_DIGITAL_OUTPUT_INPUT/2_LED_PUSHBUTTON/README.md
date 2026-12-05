@@ -24,3 +24,4 @@ Controls an LED using a tactile pushbutton wired with Arduino's internal pull-up
 
 ## Troubleshooting
 - **LED stays ON or doesn't respond:** Rotate the 4-pin pushbutton 90° or wire across diagonally opposite pins so the switch legs aren't permanently bridged.
+

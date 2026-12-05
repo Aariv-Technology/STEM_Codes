@@ -18,3 +18,4 @@ Class 8 integrates wireless Bluetooth communication, OLED graphics, RFID authent
 | 6 | Home Gas Safety System | Emergency vent + power cutoff interlock | `Servo` | [6_HOME_GAS_SAFETY_SYSTEM](6_HOME_GAS_SAFETY_SYSTEM/README.md) |
 | 7 | Arduino 4-Key Piano | Multi-button chord matrix, `tone()` | None | [7_ARDUINO_PIANO](7_ARDUINO_PIANO/README.md) |
 | 8 | Reaction Timer Game | Random delay, `millis()` timing, OLED | `Adafruit GFX Library`, `Adafruit SSD1306` | [8_REACTION_TIMER_GAME](8_REACTION_TIMER_GAME/README.md) |
+

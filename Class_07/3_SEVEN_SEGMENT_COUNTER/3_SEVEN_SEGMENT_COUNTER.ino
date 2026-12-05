@@ -35,3 +35,4 @@ void loop() {
     delay(1000);  // Display each digit for 1 second
   }
 }
+

@@ -26,3 +26,4 @@ A hardware-only electronics project using the **NE555 Timer IC** to create an ad
 ## Troubleshooting
 - **No delay / instant switch:** Verify capacitor value and ensure the potentiometer wiper is properly wired into the RC network.
 - **Output never turns off:** Check `TRIG` (Pin 2) and `THRES` (Pin 6) connections against the reference schematic in [`LINK.txt`](LINK.txt).
+

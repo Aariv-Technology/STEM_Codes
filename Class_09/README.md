@@ -21,3 +21,4 @@ Class 9 transitions students to **32-bit Wi-Fi microcontrollers (ESP32)**—cove
 
 > [!NOTE]
 > Remember to replace `YOUR_WIFI_SSID`, `YOUR_WIFI_PASSWORD`, `YOUR_BLYNK_TEMPLATE_ID`, and `YOUR_BLYNK_AUTH_TOKEN` in Projects 1–4, 6, and 7 before flashing your ESP32.
+

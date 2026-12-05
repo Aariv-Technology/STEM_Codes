@@ -29,3 +29,4 @@ A compact digital musical keyboard using four pushbuttons and a passive/piezo bu
 | `BTN1 + BTN2 + BTN3` | `587` | D5 |
 | `BTN2 + BTN3 + BTN4` | `659` | E5 |
 | All 4 (`BTN1–BTN4`) | `784` | G5 |
+

@@ -39,3 +39,4 @@ A hardware-only electronics project using the classic **NE555 Timer IC** wired i
 ## Troubleshooting
 - **LED stays solid ON or OFF:** Check Pins 2 and 6 are bridged together, Pin 4 (`RESET`) is tied to `VCC`, and capacitor polarity (`+` toward Pin 6, `-` to GND) is correct.
 - **LED burned out:** Always include a 220Ω–470Ω series resistor with the LED on Pin 3.
+

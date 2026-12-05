@@ -23,3 +23,4 @@ Monitors combustible gas/smoke concentration using an **MQ-2** gas sensor, light
 1. Allow the MQ-2 heater element **1–2 minutes** to warm up on first power-on.
 2. Open Serial Monitor (`9600` baud) to view clean-air baseline values (typically `100–250`).
 3. Adjust `GAS_THRESHOLD` (`400` default) if your room baseline differs.
+

@@ -23,3 +23,4 @@ The classic "Hello, World!" of Arduino: blinks an LED connected to digital Pin 1
 1. Open `1_LED_BLINK.ino` in Arduino IDE.
 2. Select **Tools → Board → Arduino Uno** and your COM/USB port.
 3. Click **Upload** and observe the LED blinking every second.
+

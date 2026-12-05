@@ -28,3 +28,4 @@ Measures heart rate (**BPM**) and blood oxygen saturation (**SpO2 %**) non-invas
 ## Troubleshooting
 - **`Sensor Failed!` on LCD:** Many low-cost purple/green `GY-MAX30100` boards pull the I2C lines to `1.8V` through onboard `4.7kΩ` resistors instead of `3.3V/5V`. If `pox.begin()` fails consistently, check your module's pull-up resistor configuration.
 - **Serial garbled text:** Set Serial Monitor baud rate to **`115200`**.
+

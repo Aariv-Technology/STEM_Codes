@@ -25,3 +25,4 @@ An **ESP32** automated school bell synchronized to real-world **NTP internet tim
 1. Replace `YOUR_WIFI_SSID` and `YOUR_WIFI_PASSWORD` (and adjust `gmtOffset_sec = 19800` if outside IST `+5:30`).
 2. Upload and open Serial Monitor (`115200` baud) or view the OLED screen to note the ESP32's IP address.
 3. Open `http://<ESP32_IP>/` in a browser on the same Wi-Fi network to edit **Bell 1–3** (`HH:MM`, 24-hour format) or click **RING BELL**.
+

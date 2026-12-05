@@ -23,3 +23,4 @@ Measures overhead tank water level percentage (`0–100%`) using an **HC-SR04** 
 - **Datastreams:** `V0` = Water Level (`0–100%`), `V1` = Distance from sensor (`cm`).
 - **Events:** Create two Blynk Events named `tank_full` (triggers at `>= 95%`) and `tank_empty` (triggers at `<= 10%`).
 - Set `#define TANK_HEIGHT` (default `100.0` cm) to match your physical tank depth.
+

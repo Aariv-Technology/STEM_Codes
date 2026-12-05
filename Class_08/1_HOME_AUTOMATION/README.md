@@ -28,3 +28,4 @@ Controls a room LED and a DC fan motor wirelessly from a smartphone Bluetooth Te
 | `LOFF` | Turn LED OFF |
 | `MON` | Turn Fan ON |
 | `MOFF` | Turn Fan OFF |
+

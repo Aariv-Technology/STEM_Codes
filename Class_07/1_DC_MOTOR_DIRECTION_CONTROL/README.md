@@ -30,3 +30,4 @@ Followed by a `2 second` stop before repeating.
 
 ## Troubleshooting
 - **Motors don't spin:** Confirm the `ENA` and `ENB` jumpers are seated on the L298N board and Arduino `GND` is connected to the battery `-` terminal.
+

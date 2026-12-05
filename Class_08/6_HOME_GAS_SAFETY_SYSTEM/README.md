@@ -28,3 +28,4 @@ A multi-action kitchen/home gas safety controller using an **MQ-2 gas sensor**, 
 ## How It Works
 - **Normal (`gasValue <= 350`):** Green LED ON, buzzer OFF, window closed (`0°`), pushbutton toggles the relay ON/OFF safely.
 - **Gas Leak (`gasValue > 350`):** Red LED & buzzer ON, window servo opens (`90°`) to ventilate, and relay is **forced OFF** (`HIGH`) as an electrical safety cutoff.
+

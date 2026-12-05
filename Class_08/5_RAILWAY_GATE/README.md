@@ -25,3 +25,4 @@ Simulates an automated railway level crossing using two **IR obstacle sensors** 
 1. Starts with the barrier **OPEN** (`90°`) and Green LED ON.
 2. When `IR1` reads `LOW` and `!gateClosed`, the servo lowers to `0°`, Red LED turns ON, and `gateClosed` becomes `true`.
 3. When `IR2` reads `LOW` and `gateClosed`, the servo raises to `90°`, Green LED turns ON, and `gateClosed` resets to `false`.
+

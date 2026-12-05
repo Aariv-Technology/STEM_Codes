@@ -31,3 +31,4 @@ A single-axis automatic solar tracker that compares light intensity across two *
 
 > [!TIP]
 > If the panel turns *away* from the light source during testing, either swap `A0` and `A1` or reverse the `servoPos -= stepSize` / `+= stepSize` direction for your physical servo mounting orientation.
+

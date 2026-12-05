@@ -24,3 +24,4 @@ Tests human reflex speed using an **SSD1306 OLED**, **LED indicator**, and **pus
 1. Press the button when prompted **`Push button to start game`**.
 2. Wait through **`Get Ready!`** → **`Get Set!`** and a random delay (`1–5 seconds`).
 3. As soon as **`GO!`** appears and the LED turns ON, press the button as fast as possible to view your reaction time (e.g., `0.24 s`).
+

@@ -29,3 +29,4 @@ Combines automatic soil-moisture irrigation (with hysteresis `< 20%` ON / `> 80%
 | `1` | Switch to **MANUAL** mode and turn Pump **ON** |
 | `0` | Switch to **MANUAL** mode and turn Pump **OFF** |
 | `A` | Return to **AUTO** soil-moisture control mode |
+

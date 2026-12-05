@@ -31,3 +31,4 @@ An **ESP32** classroom attendance logger combining an **MFRC522 RFID reader**, *
 1. Set `YOUR_WIFI_SSID` and `YOUR_WIFI_PASSWORD`, upload, and open Serial Monitor at **`115200`** baud (set line ending to *Newline*).
 2. Press the mode button on `GPIO 4` to enter **`REGISTER MODE`**, scan a new RFID card, and type the student's name in Serial Monitor.
 3. Press the button again for **`ATTENDANCE`** mode—each tap logs **`IN`** or **`OUT`** with the current NTP time on both OLED and Serial Monitor.
+

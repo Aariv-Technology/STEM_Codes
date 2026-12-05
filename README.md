@@ -107,3 +107,4 @@ python emotion_detection.py
 > - **Class 9 Project 6 (`6_ENERGY_MONITORING_SYSTEM`)** connects to **220V–240V AC mains** through `ZMPT101B` and `ACS712` modules. Build and test only under qualified instructor supervision with insulated enclosures and power disconnected during wiring.
 > - **ESP32 3.3V Logic:** ESP32 GPIO/ADC pins are **3.3V max** (not 5V tolerant). Use voltage dividers for 5V sensors (`HC-SR04` ECHO, `ACS712` analog output) when wiring to an ESP32.
 > - **Relays & Motors:** Use external 5V–12V power supplies for DC motors, pumps, and servos rather than drawing motor current directly from the Arduino/ESP32 5V/3.3V regulator pins.
+

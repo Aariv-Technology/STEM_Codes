@@ -21,3 +21,4 @@ Cycles a DC fan motor through 4 PWM speed levels (`0`, `100`, `180`, `255`) on e
 ## How It Works
 1. `speeds[] = {0, 100, 180, 255}` holds four 8-bit PWM duty cycles.
 2. Each debounced button press increments `step = (step + 1) % 4`, updates `analogWrite(ENA, speeds[step])`, and waits for release so one press advances only one speed step.
+

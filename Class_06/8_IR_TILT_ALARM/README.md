@@ -25,3 +25,4 @@ A dual-sensor anti-theft / intrusion alarm combining an **IR obstacle sensor** a
 
 ## Troubleshooting
 - **IR always reads `LOW`:** Adjust the blue potentiometer on the IR module until the detection LED turns off with no obstacle present.
+

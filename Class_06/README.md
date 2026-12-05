@@ -23,3 +23,4 @@ Class 6 introduces students to core electronics and physical computing: non-prog
 
 ## Libraries Required
 No external Arduino libraries are required for Class 6—every sketch uses built-in Arduino core functions.
+

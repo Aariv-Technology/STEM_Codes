@@ -24,3 +24,4 @@ Detects a person approaching within `20 cm` using an **HC-SR04** ultrasonic sens
 1. `getDistance()` measures echo time with a `30,000 µs` timeout and converts to centimeters.
 2. When `0 < distance <= 20` cm, `doorServo.write(90)` opens the door, waits `3000 ms`, then returns to `0°`.
 3. Serial Monitor (`9600` baud) logs distance and door state.
+

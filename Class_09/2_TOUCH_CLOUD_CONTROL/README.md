@@ -25,3 +25,4 @@ Dual-control smart switch powered by an **ESP32**: toggle a relay-connected appl
 1. Create a **Push Button** widget (not Switch) bound to **`V0`** (`0` / `1`).
 2. Update `BLYNK_TEMPLATE_ID`, `BLYNK_AUTH_TOKEN`, `ssid`, and `pass` in `2_TOUCH_CLOUD_CONTROL.ino`.
 3. Upload to ESP32 and monitor at **`115200`** baud.
+

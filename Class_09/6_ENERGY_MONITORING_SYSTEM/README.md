@@ -17,3 +17,4 @@ A two-stage **ESP32** AC electrical energy meter using a **ZMPT101B** AC voltage
 | :--- | :---: | :--- |
 | `ZMPT101B` Voltage Sensor `OUT` | `GPIO 35` | ADC1 input-only |
 | `ACS712` Current Sensor `OUT` | `GPIO 34` | ADC1 input-only (via 5V→3.3V divider) |
+

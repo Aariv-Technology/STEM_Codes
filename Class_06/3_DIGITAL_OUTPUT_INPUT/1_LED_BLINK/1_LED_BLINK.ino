@@ -10,3 +10,4 @@ void loop() {
   digitalWrite(LED, LOW);   // Turn LED OFF
   delay(1000);              // Wait 1 second
 }
+

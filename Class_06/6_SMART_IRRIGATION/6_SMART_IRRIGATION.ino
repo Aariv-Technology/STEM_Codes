@@ -34,3 +34,4 @@ void loop() {
   // Between 20% and 80% — pump stays in previous state (hysteresis)
   delay(1000);
 }
+

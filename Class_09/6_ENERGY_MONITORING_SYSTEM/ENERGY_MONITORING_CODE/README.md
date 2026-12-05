@@ -27,3 +27,4 @@ Continuously measures AC RMS **Voltage (V)**, **Current (A)**, **Active Power (W
 1. Complete [`VOLTAGE_CALIBRATION`](../VOLTAGE_CALIBRATION/README.md) first and paste the calibrated value into `#define SENSITIVITY`.
 2. Ensure **no AC load is running** during boot so `ACS.autoMidPoint()` calibrates the zero-current midpoint accurately.
 3. Update `BLYNK_TEMPLATE_ID`, `BLYNK_AUTH_TOKEN`, `ssid`, and `pass`, then upload.
+

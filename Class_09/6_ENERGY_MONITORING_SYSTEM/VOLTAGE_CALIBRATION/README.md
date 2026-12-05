@@ -17,3 +17,4 @@ Determines the exact sensitivity multiplier for your **ZMPT101B** AC voltage sen
 2. Upload `VOLTAGE_CALIBRATION.ino` and open Serial Monitor at **`115200`** baud.
 3. The sketch sweeps `sensitivityValue` from `0.0` to `1000.0` in `0.25` steps until `getRmsVoltage()` matches `ACTUAL_VOLTAGE ± 1.0V`.
 4. Copy the printed **`Sensitivity Value`** into `#define SENSITIVITY` inside [`ENERGY_MONITORING_CODE.ino`](../ENERGY_MONITORING_CODE/ENERGY_MONITORING_CODE.ino).
+

@@ -26,3 +26,4 @@ Press **`q`** or **`ESC`** in the video window to exit cleanly.
 ## Troubleshooting
 - **Slow FPS:** DeepFace runs neural inference on every frame per face; good lighting and single-face framing improve speed, or you can analyze every *N*-th frame.
 - **Webcam permission error (macOS):** Grant Camera access to your Terminal / IDE under *System Settings → Privacy & Security → Camera*.
+

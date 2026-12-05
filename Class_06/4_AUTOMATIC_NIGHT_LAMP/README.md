@@ -29,3 +29,4 @@ Automatically turns an LED ON when ambient light drops (darkness) and OFF when l
 LDR Value: 280
 LDR Value: 745
 ```
+

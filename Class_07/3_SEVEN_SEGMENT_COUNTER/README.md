@@ -26,3 +26,4 @@ Displays digits `0` through `9` sequentially every second on a **Common Cathode*
 
 ## How It Works
 The `digits[10][7]` lookup table stores ON/OFF states for segments `a–g` for each digit `0–9`. `loop()` iterates `0..9`, displaying each digit for `1000 ms`.
+

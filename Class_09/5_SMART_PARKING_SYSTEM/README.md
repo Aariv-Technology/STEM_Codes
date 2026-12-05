@@ -26,3 +26,4 @@ Creates a standalone **ESP32 Wi-Fi Hotspot (`SmartParking`)** hosting a live aut
 2. Connect your phone/laptop to the **`SmartParking`** Wi-Fi hotspot.
 3. Check Serial Monitor (`115200` baud) for the AP IP address (typically `192.168.4.1`) and open `http://192.168.4.1/` in a browser.
 4. Place a toy car in front of `GATE_IR`—booking buttons appear automatically for available slots!
+

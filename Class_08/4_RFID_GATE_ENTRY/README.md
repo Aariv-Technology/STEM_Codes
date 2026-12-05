@@ -34,3 +34,4 @@ An access-control gate system using an **MFRC522 RFID reader**, **SSD1306 OLED d
 1. Press the button on `D2` to toggle to **`MODE: REGISTER`** and tap your RFID card to save its UID.
 2. Press the button again to return to **`MODE: SCAN`**.
 3. Tap the registered card → OLED shows **`ACCESS GRANTED`** and the gate opens for `3 seconds`; any other card shows **`ACCESS DENIED`**.
+

@@ -32,3 +32,4 @@ Reads ambient temperature and humidity from a **DHT11** sensor and precipitation
 ## Troubleshooting
 - **Blank LCD blocks or no text:** Adjust the blue contrast potentiometer on the I2C backpack, or run an I2C scanner if your LCD address is `0x3F` instead of `0x27`.
 - **`Sensor Error!` shown:** Verify DHT11 3-pin vs 4-pin wiring (`DATA` on `D7`).
+

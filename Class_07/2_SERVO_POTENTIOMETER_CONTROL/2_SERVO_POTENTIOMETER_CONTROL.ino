@@ -38,3 +38,4 @@ void loop() {
 
   delay(15);  // Small delay for servo to settle
 }
+

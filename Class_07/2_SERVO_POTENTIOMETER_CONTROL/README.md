@@ -23,3 +23,4 @@ Controls the angular position (`0°–180°`) of an SG90/MG90S servo motor smoot
 ## How It Works
 1. Reads `potValue` (`0–1023`), maps and clamps it to `0–180°`.
 2. Compares against `lastAngle`; only calls `myServo.write(angle)` and prints to Serial (`9600` baud) when the angle changes.
+
